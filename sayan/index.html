@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1 class="logo">MyDevSpace</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-btn">Toggle Theme</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <article class="bio-card">
+                <h3>Hello, I'm Sayan Sarkar</h3>
+                <p>I am a passionate web developer learning to build interactive and responsive websites. I love turning complex problems into beautiful, logical code.</p>
+                <button id="greeting-btn">Say Hello!</button>
+            </article>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <article class="project-card" onmouseover="hoverEffect(this)" onmouseout="removeHoverEffect(this)">
+                    <h3>Weather App</h3>
+                    <p>A dynamic web app that checks the weather using external APIs.</p>
+                </article>
+                <article class="project-card" onmouseover="hoverEffect(this)" onmouseout="removeHoverEffect(this)">
+                    <h3>Task Tracker</h3>
+                    <p>A productivity tool built with JavaScript to manage daily goals.</p>
+                </article>
+                <article class="project-card" onmouseover="hoverEffect(this)" onmouseout="removeHoverEffect(this)">
+                    <h3>Landing Page</h3>
+                    <p>A beautifully designed product landing page focused on conversion.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <article>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="text" id="email" placeholder="Enter your email">
+                    </div>
+                    <button type="submit">Send Message</button>
+                    <p id="form-feedback"></p> 
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MyDevSpace. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
